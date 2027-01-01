@@ -1,5 +1,11 @@
 # Agent Secret Guard — Secret Scanning Skill for AI Coding Agents
 
+![agent-secret-guard-skill hero](assets/hero.svg)
+
+```bash
+npx skills add ruslaimob/agent-secret-guard-skill
+```
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](agent_secret_guard.py)
