@@ -1,5 +1,11 @@
 # Agent Secret Guard — AI 编程 Agent 密钥泄露防护 Skill
 
+![agent-secret-guard-skill hero](assets/hero.svg)
+
+```bash
+npx skills add ruslaimob/agent-secret-guard-skill
+```
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![零依赖](https://img.shields.io/badge/dependencies-zero-brightgreen.svg)](agent_secret_guard.py)
